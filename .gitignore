@@ -1,0 +1,12 @@
+.env*
+!.env.example
+node_modules/
+.next/
+data/
+backups/
+*.jsonl
+scripts/out/
+.vercel/
+coverage/
+playwright-report/
+test-results/
